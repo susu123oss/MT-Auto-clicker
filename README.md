@@ -1,198 +1,244 @@
+<p align="center">
+  <img src="assets/icon.png" width="108" alt="MT AutoClicker Icon" />
+</p>
+
 <h1 align="center">MT AutoClicker</h1>
 
 <p align="center">
-  <strong>MT 连点器 · 为 iPhone 打造的智能自动操作工具</strong>
+  <strong>iOS Persistent Visual Recognition, Multi-Gesture Touch &amp; On-Device Automation Runtime</strong>
 </p>
 
 <p align="center">
-  把重复点击、固定手势、画面识别与连续操作交给 MT。<br>
-  更少重复操作，更专注真正重要的事情。
+  From HUD-excluded screen capture, template image matching, color scanning, UI node picking, and local PP-OCRv6<br>
+  to multi-point touch gestures, macro recording, conditional flows, and scheduled execution—<br>
+  turning repetitive manual screen work into a persistent, adaptive on-device automation workflow.
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/Version-v1.1.4-0A84FF?style=flat-square">
-  <img alt="iOS" src="https://img.shields.io/badge/iOS-14%2B-111111?style=flat-square&logo=apple">
-  <img alt="Install" src="https://img.shields.io/badge/Install-TrollStore-5E5CE6?style=flat-square">
-  <img alt="Language" src="https://img.shields.io/badge/Language-中文-34C759?style=flat-square">
+  <a href="https://github.com/susu123oss/MT-Auto-clicker/releases/latest"><img alt="Latest Release" src="https://img.shields.io/github/v/release/susu123oss/MT-Auto-clicker?style=flat-square&label=Latest%20Release&color=0A84FF"></a>
+  <img alt="iOS 14+" src="https://img.shields.io/badge/iOS-14.0%2B-111827?style=flat-square&logo=apple">
+  <img alt="Architecture" src="https://img.shields.io/badge/Arch-arm64%20%7C%20arm64e-5E5CE6?style=flat-square">
+  <img alt="Environment" src="https://img.shields.io/badge/Install-TrollStore%20%7C%20Rootless%20%7C%20RootHide%20%7C%20Rootful-2563EB?style=flat-square">
+  <img alt="UI Language" src="https://img.shields.io/badge/UI-%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-34C759?style=flat-square">
+  <img alt="Co-Built with Google Gemini" src="https://img.shields.io/badge/Co--Built%20with-Google%20Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white">
 </p>
 
 <p align="center">
-  <a href="#最新版本">最新版本</a> ·
-  <a href="#下载与安装">下载与安装</a> ·
-  <a href="#mt-连点器是什么">产品介绍</a> ·
-  <a href="#核心体验">核心体验</a> ·
-  <a href="#适用场景">适用场景</a> ·
-  <a href="#兼容性">兼容性</a>
+  <strong>English</strong> · <a href="./README_CN.md">简体中文</a>
 </p>
-
-> 本仓库用于 **MT 连点器正式版本发布与下载**。  
-> 这里不提供项目源码、内部实现、构建方式或技术细节。
-
----
-
-## 最新版本
-
-### v1.1.4
 
 <p align="center">
-  <a href="https://github.com/susu123oss/MT-Auto-clicker/releases/latest"><strong>前往 Releases 下载最新版本</strong></a>
+  <a href="#download--installation">Download</a> ·
+  <a href="#what-is-mt-autoclicker">Overview</a> ·
+  <a href="#core-capabilities">Capabilities</a> ·
+  <a href="#typical-automation-workflow">Workflow</a> ·
+  <a href="#visual-perception--recognition-engine">Visual Engine</a> ·
+  <a href="#independent-runtime-hud--dual-input">Runtime HUD</a> ·
+  <a href="#compatibility--runtime-boundaries">Compatibility</a> ·
+  <a href="#getting-started-path">Getting Started</a> ·
+  <a href="#mt-family-ecosystem">MT Family</a>
 </p>
 
-MT 连点器持续围绕稳定性、操作体验和真实设备适配进行优化。  
-建议始终使用本仓库发布的最新正式版本，以获得更完整的体验。
+> [!NOTE]
+> **MT AutoClicker** is a general-purpose on-device touch automation and visual UI testing runtime designed strictly for personal productivity, UI regression testing, accessibility workflows, and authorized technical scenarios. Please comply with applicable laws and target application terms.
 
 ---
 
-## MT 连点器是什么
+## Download &amp; Installation
 
-MT 连点器是一款面向 iPhone 的智能自动操作工具。
-
-它不只是“自动点几下屏幕”，而是希望把一连串重复、机械、需要持续盯着屏幕完成的操作，整理成更自然、更稳定、更高效的自动化体验。
-
-从简单的连续点击，到长按、双击、滑动、拖拽、多点操作，再到根据画面中的图片、颜色或文字决定下一步动作，MT 连点器希望把常见的手机自动操作集中到一个统一入口里。
+Download the package matching your iOS environment from [**GitHub Releases**](https://github.com/susu123oss/MT-Auto-clicker/releases) (where full version history and bilingual release notes are maintained):
 
 <p align="center">
-  <strong>重复的事情交给 MT，真正需要判断的事情留给你。</strong>
+  <a href="https://github.com/susu123oss/MT-Auto-clicker/releases/latest"><strong>⬇ Download Latest Release</strong></a>
 </p>
 
----
+| Environment Type | Package &amp; Scheme | Supported iOS Range | Representative Tools | Characteristics &amp; Selection Notes |
+| :--- | :--- | :--- | :--- | :--- |
+| **TrollStore**<br>*(No Jailbreak)* | `MT-AutoClicker-*.tipa`<br>`arm64` Standalone App | `iOS 14.0 – 16.6.1`<br>`16.7 RC` / `17.0` | • **TrollStore** / **TrollStore 2**<br>• *Also recommended for **Bootstrap / Serotonin / NathanLR** semi-jailbreaks* | Installs permanently via CoreTrust without a full jailbreak. Best choice for stock TrollStore devices and semi-jailbreak setups. |
+| **Rootless Jailbreak** | `MT-AutoClicker-*-rootless.deb`<br>`iphoneos-arm64` (`/var/jb`) | `iOS 15.0+` | • **Dopamine** *(Standard)*<br>• **palera1n (Rootless)** / **meowbrek2**<br>• **XinaA15 v2** / **Fugu15 Max** | Mainstream iOS 15+ jailbreak standard. Keeps the sealed system root volume untouched and isolates files under `/var/jb`. |
+| **RootHide Jailbreak** | `MT-AutoClicker-*-roothide.deb`<br>`iphoneos-arm64e` (`.jbroot`) | `iOS 15.0+`<br>*(arm64e devices)* | • **Dopamine (RootHide)**<br>• **Relaxin** / **Relaxin Lite** | Stealth-focused jailbreak using randomized `.jbroot` directories to conceal jailbreak traces; requires `iphoneos-arm64e` packages. |
+| **Rootful Jailbreak** | `MT-AutoClicker-*-rootful.deb`<br>Legacy Rootful (`/Applications`) | `iOS 14.0 – 14.8.1`<br>*(plus `palera1n` FakeFS)* | • **Taurine** / **unc0ver**<br>• **checkra1n** / **Odysseyra1n**<br>• **palera1n (Rootful / FakeFS)** | Classic rootful layout (traditionally tagged `iphoneos-arm` in package managers) installed via Sileo, Cydia, or Zebra. |
 
-## 核心体验
-
-### 智能连点
-
-适合需要持续点击、连续触发或固定位置重复操作的场景。
-
-- 连续点击
-- 多位置点击
-- 自定义执行节奏
-- 长时间任务运行
-- 任务状态快速查看
-
-### 丰富手势
-
-不局限于单一点击，可以组合更接近真实操作习惯的动作。
-
-- 点击
-- 双击
-- 长按
-- 滑动
-- 拖拽
-- 多点操作
-
-### 画面识别
-
-让自动化不再只是“固定坐标执行”。
-
-MT 可以根据屏幕中出现的内容决定何时继续下一步，例如：
-
-- 找图
-- 找色
-- 找字
-- 指定区域识别
-- 识别后继续执行动作
-
-这让自动操作可以更好地适应界面变化，而不是只能机械重复。
-
-### 文字识别
-
-对于需要根据屏幕文字继续操作的场景，可以直接使用文字识别能力辅助任务判断。
-
-无需一直守在屏幕前确认某段文字是否已经出现，让流程更自然。
-
-### 悬浮操作
-
-运行任务时，可以通过悬浮入口快速查看和控制当前状态。
-
-不用频繁在多个页面之间切换，启动、查看、控制和结束任务都更直接。
-
-### 系统输入体验
-
-需要输入文字时，依然可以使用熟悉的系统输入体验。
-
-支持中文输入、输入法切换以及常用的复制、粘贴、全选等操作，让自动化流程与日常使用方式保持一致。
-
-### 横竖屏与主题
-
-无论竖屏还是横屏，都尽量保持自然的操作体验。
-
-同时支持浅色与深色界面，让 MT 在不同使用环境下都保持统一、清晰。
+> [!IMPORTANT]
+> - **Quick Selection Rule**: Stock TrollStore or semi-jailbreak (`Bootstrap` / `Serotonin` / `NathanLR`) → choose **`.tipa`**; standard Rootless (`Dopamine` / `palera1n` / `XinaA15 v2`) → choose **`-rootless.deb`**; stealth RootHide (`Dopamine RootHide` / `Relaxin`, tagged `iphoneos-arm64e`) → choose **`-roothide.deb`**; classic Rootful (`Taurine` / `unc0ver` / `checkra1n`) → choose **`-rootful.deb`**. Do not cross-install mismatched formats.
+> - **About Architecture Tags**: Package manager tags (`iphoneos-arm` for legacy rootful, `iphoneos-arm64` for rootless, `iphoneos-arm64e` for RootHide) denote the **jailbreak packaging scheme**, not your iPhone's physical CPU model.
 
 ---
 
-## 适用场景
+## What Is MT AutoClicker
 
-MT 连点器适合处理那些 **高频、重复、固定、需要持续执行** 的操作，例如：
+Simple auto-tappers stop at repeating fixed screen coordinates on a timer. **MT AutoClicker** is architected around a full closed loop of **screen perception, conditional evaluation, and persistent touch execution**:
 
-- 重复点击与固定手势
-- App 界面测试与回归验证
-- 连续操作流程演示
-- 等待指定图片、颜色或文字出现后继续
-- 需要长时间运行的重复任务
-- 需要减少人工重复操作的日常自动化场景
+| Stage | Objective | How MT AutoClicker Solves It |
+| :--- | :--- | :--- |
+| **1. Capture Cleanly** | Read real foreground screen state | Built-in screen capture service automatically excludes MT's own floating HUD so overlays never pollute recognition |
+| **2. Perceive Targets** | Adapt to dynamic UI changes | Template image matching, multi-point color scanning, UI node picking, and local **PP-OCRv6** text recognition |
+| **3. Decide Next Step** | Handle branches &amp; dynamic delays | Condition evaluation, hit/miss branching, wait/retry policies, region constraints, and loop counters |
+| **4. Execute Touch** | Dispatch natural device gestures | Tap, double tap, long press, swipe, drag, multi-finger gestures, and recorded touch macro playback |
+| **5. Organize &amp; Schedule** | Reuse &amp; time-trigger workflows | Structured profiles, configuration backup/sharing, and scheduled automatic profile execution |
+| **6. Run Persistently** | Survive app switching &amp; dismissal | Independent Runtime HUD continues executing smoothly even if the main app is dismissed from the App Switcher |
 
-它的价值不在于“点得更快”，而在于把原本需要反复手动完成的动作，变成一套更省心的执行流程。
-
----
-
-## 下载与安装
-
-请从本仓库的 [Releases](https://github.com/susu123oss/MT-Auto-clicker/releases) 页面下载最新正式版本。
-
-| 项目 | 当前说明 |
-| --- | --- |
-| **安装方式** | TrollStore |
-| **安装包** | TIPA |
-| **最低系统** | iOS 14.0 |
-| **当前版本** | v1.1.4 |
-
-下载完成后，通过 TrollStore 安装对应 TIPA 即可。
-
-> 不建议从来源不明的第三方渠道获取安装包。正式版本与更新说明以本仓库 Releases 为准。
+Viewed step by step, **MT AutoClicker** operates as a self-contained **iOS On-Device Visual Recognition &amp; Touch Automation Runtime** rather than a mere coordinate timer.
 
 ---
 
-## 兼容性
+## Core Capabilities
 
-MT 连点器以真实 iPhone 使用体验为主要目标。
+### 1. Multi-Point Touch &amp; Rich Gesture Engine
 
-当前正式版本面向：
+| Dimension | Supported Scope |
+| :--- | :--- |
+| **Gesture Types** | Single Tap · Double Tap · Long Press · Linear &amp; Curved Swipe · Drag &amp; Drop · Multi-Point / Multi-Finger Simultaneous Touch |
+| **Timing &amp; Pacing** | Configurable tap interval, press duration, swipe duration, cycle count, execution timeout, and humanized coordinate/timing offsets |
+| **Orientation &amp; Feedback** | Automatic `Portrait` / `Landscape` touch coordinate adaptation plus optional real-time touch point and swipe trail visual indicators |
 
-- iOS 14.0 及以上系统
-- TrollStore 安装环境
-- iPhone arm64 设备
+### 2. Touch Macro Recording &amp; Playback
 
-不同系统版本、设备型号、前台应用和输入环境可能存在差异。  
-如果遇到异常，建议先更新到最新版本后再进行验证。
+When complex multi-step gestures are awkward to plot point by point, record your real finger interactions directly on screen and replay them with preserved spatial trajectories and relative timings—or combine recorded sequences with recognition steps inside a profile.
+
+### 3. Clean Screen Capture &amp; Template Image Matching
+
+- **HUD-Excluded Capture**: Captures the active foreground app without rendering MT AutoClicker's own floating ball or control panel into the frame.
+- **High-Speed Template &amp; Feature Matching**: C/C++ accelerated grayscale band, integral-image, and multi-scale matching with last-hit region fast paths for rapid repeated checks.
+- **Interactive Cropper &amp; Magnifier**: Crop template images directly on device with pinch-to-zoom, pan gestures, and a pixel-level magnifier.
+
+### 4. Multi-Point Color Matching &amp; Region Scanning
+
+- **Single &amp; Multi-Point Color Signatures**: Anchor relative color offsets to distinguish exact UI states, badges, or button enabled/disabled transitions with far fewer false positives than single-pixel checks.
+- **Configurable Tolerance &amp; Search Regions**: Fine-tune color similarity thresholds and restrict scans to targeted screen rectangles to minimize latency and thermal load.
+
+### 5. On-Device PP-OCRv6 Text Recognition
+
+- **Offline Local Inference**: Powered by an embedded **PP-OCRv6** ONNX recognition pipeline—zero network uploads, zero cloud API latency, and complete screen privacy.
+- **Hardware-Aware Acceleration**: Automatically utilizes **CoreML / Apple Neural Engine** on supported modern devices while routing older non-ANE devices directly to a stable **CPU** execution path.
+- **Fast / Accurate Modes &amp; Frame Caching**: Choose between rapid polling and high-accuracy text recognition, backed by frame-and-region text caching to avoid redundant OCR passes.
+
+### 6. UI Node Picking &amp; Element Matching
+
+Alongside pixel-based image, color, and OCR recognition, use the interactive **Node Picker Overlay** to inspect accessible foreground UI elements and trigger actions by structural element attributes.
+
+### 7. Structured Automation Flows, Profiles &amp; Scheduling
+
+- **Condition-Driven Actions**: Chain *Capture → Image / Color / Text / Node Check → Hit / Miss Action → Tap / Swipe / Wait / Retry / Jump* into cohesive multi-step profiles.
+- **Profile Management &amp; Scheduled Runs**: Organize profiles per app or scenario, test individual recognition rules with live visual overlays, and configure **Scheduled Tasks** to trigger profiles at designated times.
+
+### 8. Visual Coordinate Picker &amp; Live Recognition Overlay
+
+- **On-Screen Precision Tools**: Drag crosshairs, resize rectangular detection zones, inspect exact pixel coordinates/colors via the magnifier, and run one-tap **Live Recognition Tests** that highlight matched bounding boxes and confidence scores directly over the target screen.
 
 ---
 
-## 关于版本更新
+## Typical Automation Workflow
 
-本下载仓库只关注正式版本交付。
+```mermaid
+flowchart LR
+    A["Launch Runtime HUD"] --> B["Clean Screen Capture"]
+    B --> C1["Image / Color Match"]
+    B --> C2["Local PP-OCRv6 / UI Node"]
+    C1 --> D["Condition & Branch Check"]
+    C2 --> D
+    D --> E["Touch / Gesture / Macro"]
+    E --> F["Wait / Retry / Next Step"]
+    F --> B
+```
 
-每次发布会优先说明用户真正关心的内容：
+In practice, building a reliable adaptive workflow follows a straightforward loop:
 
-- 新增了什么
-- 哪些体验得到优化
-- 修复了哪些问题
-- 是否有需要注意的兼容性变化
+```text
+Open Target App with Floating Runtime HUD
+  ↓  Pick Coordinates, Crop Image Templates, Sample Colors, or Set OCR Keywords
+  ↓  Verify Accuracy Instantly with the Live Recognition Test Overlay
+  ↓  Configure Hit / Miss Actions, Gestures, Intervals, and Stop Conditions
+  ↓  Save Profile (Optional: Attach a Scheduled Trigger)
+  ↓  Start Execution & Monitor / Pause / Stop Anytime from the Floating Ball
+```
 
-不会在下载仓库中公开内部架构、实现方案、构建流程或其他开发细节。
+Instead of blindly tapping fixed pixels when an interface lags or shifts, **the runtime sees the current screen state first and acts only when conditions match.**
 
 ---
 
-## 使用边界
+## Visual Perception &amp; Recognition Engine
 
-MT 连点器是一款通用自动操作工具。
+Designed from the ground up to stay fast, cool, and stable during extended mobile runs:
 
-请仅在你拥有、管理或已经获得明确许可的设备、应用与测试场景中使用，并遵守当地法律法规、平台规则以及目标应用的使用条款。
+- **Zero Self-Interference**: The capture service strips MT's floating HUD windows at capture time, preventing false self-matches without flickering the floating ball on screen.
+- **Hot-Path Native Execution**: Pixel scanning, color tolerance evaluation, integral-image precomputation, and region cropping execute in tight C/C++ paths rather than heavy UIKit redraws.
+- **Memory-Bounded Caching**: Short-lived frame and region caches accelerate multi-rule checks on the same screen while automatically releasing buffers under system memory pressure.
 
-请勿用于破坏公平性、绕过限制、骚扰他人、未经授权操作第三方账户或其他不当用途。
+---
+
+## Independent Runtime HUD &amp; Dual Input
+
+Engineered so configuration and long-running execution never get in each other's way:
+
+- **Decoupled Persistent Runtime**: The floating Runtime HUD runs in its own independent lifecycle. Even if you swipe the main **MT AutoClicker** app away from the iOS App Switcher, the floating ball, recognition engine, and running tasks stay alive until you explicitly close the HUD.
+- **Dual Input System**:
+  - **Full iOS System Keyboard**: Supports native Chinese/English keyboards, third-party keyboard extensions, globe-key switching, landscape keyboard geometry, and zero-switch background clipboard copy/paste directly inside floating modals.
+  - **Built-in Pinyin &amp; Numeric Keypads**: Includes a self-contained Pinyin / Shuangpin / Emoji keyboard and quick numeric keypad for fast parameter entry anywhere.
+- **Themes &amp; Interactive Companion**: Synchronizes dynamically between **Light** and **Dark** appearance without restarting the HUD, and includes an optional interactive floating pet mode capable of linking with [**MT Agent**](https://github.com/susu123oss/MT-Agent) on the same device.
+
+---
+
+## Compatibility &amp; Runtime Boundaries
+
+| Item | Current Scope &amp; Behavior |
+| :--- | :--- |
+| **System** | iOS 14.0+ |
+| **Architecture** | `iphoneos-arm64` (TrollStore / Rootful / Rootless); `iphoneos-arm64e` packaging for RootHide |
+| **Installation** | TrollStore (`.tipa`) or Jailbreak Package Manager (`.deb`) |
+| **UI Language** | Simplified Chinese (`简体中文`) in-app interface |
+| **Runtime Lifecycle** | Independent floating HUD persists after dismissing the main app; exits cleanly when closed from HUD |
+| **Touch Routing** | Dedicated compatibility paths for `iOS 14` and `iOS 15+` across portrait &amp; landscape orientations |
+| **On-Device OCR** | Embedded `PP-OCRv6` ONNX engine (`CoreML / ANE` on modern devices; automatic `CPU` path on older hardware) |
+| **Theme Support** | Live `Light / Dark` dynamic appearance synchronization across main app and floating HUD |
+
+> [!TIP]
+> Touch dispatch and hardware OCR capabilities vary across iOS versions (`iOS 14` vs. `iOS 15+`) and SoC generations. MT AutoClicker automatically probes device capabilities at startup to select the matching touch pipeline and OCR execution provider without manual tuning.
+
+---
+
+## Getting Started Path
+
+1. Install the package matching your TrollStore or jailbreak environment and launch **MT AutoClicker**.
+2. Toggle on the **Floating Runtime HUD** and switch to your target app.
+3. Start with a simple **Single / Multi-Point Tap or Swipe** profile to familiarize yourself with floating start/pause/stop controls.
+4. Use the **Region &amp; Template Picker** to add an **Image Match**, **Color Match**, or **PP-OCRv6 Text** rule, and click **Test** to preview live recognition hits.
+5. Combine recognition rules with **Conditional Actions** or **Recorded Touch Macros** so workflows adapt automatically to loading screens and popups.
+6. Organize your workflows into named **Profiles** and enable **Scheduled Execution** for hands-free recurring tasks.
+
+---
+
+## MT Family Ecosystem
+
+**MT AutoClicker** is part of the **MT Family**—four specialized iOS engineering tools sharing unified design craft and cross-tool workflows:
+
+| Product | Positioning | Target Environment | Public Releases |
+| :--- | :--- | :--- | :--- |
+| [**MT MemoryToolkit**](https://github.com/susu123oss/MemoryToolkit-Release) | iOS ARM64 Dynamic Memory Analysis, Hardware Breakpoint &amp; Automation Workbench | `TrollStore` · `Rootless` · `RootHide` · `Rootful` (`iOS 14.0+`) | [Releases](https://github.com/susu123oss/MemoryToolkit-Release/releases/latest) |
+| [**MT MemoryToolkit Dark**](https://github.com/susu123oss/MemoryToolkitDark-Release) | High-iOS Sideload `arm64e` Dynamic Memory Analysis &amp; Hardware Breakpoint Workbench | Sideload `.tipa / .ipa` · No JB · No TrollStore (`iOS 17.0–18.7.1` · `26.0–26.0.1`) | [Releases](https://github.com/susu123oss/MemoryToolkitDark-Release/releases/latest) |
+| [**MT Agent**](https://github.com/susu123oss/MT-Agent) | Native iOS/iPadOS AI Engineering Workstation (Codex, Runtimes, Git, ReverseTools &amp; Live MT MCP) | `TrollStore` · `Rootless` · `RootHide` · `Rootful` (`iOS 15.0+`) | [Releases](https://github.com/susu123oss/MT-Agent/releases/latest) |
+| **MT AutoClicker** *(Current)* | Persistent Visual Recognition (`PP-OCRv6` / Image / Color / Node) &amp; Touch Automation Runtime | **`TrollStore` · `Rootless` · `RootHide` · `Rootful`** (`iOS 14.0+`) | [**Releases**](https://github.com/susu123oss/MT-Auto-clicker/releases/latest) |
+
+---
+
+## Responsible Use &amp; Safety
+
+- Use **only** on devices, applications, and testing scenarios you own, manage, or hold explicit permission to automate.
+- Do not use to disrupt service fairness, bypass security controls, harass others, operate third-party accounts without authorization, or violate laws and platform terms.
+- Automated touch gestures perform real inputs against foreground apps—always configure clear stop conditions and verify recognition zones before unattended runs.
+
+---
+
+## A Final Word
+
+Making mobile automation feel effortless on a single iPhone—keeping the floating HUD alive independently, excluding overlays cleanly from captures, routing landscape keyboards and clipboard paste without hiccups, and running OCR smoothly across both old and new chips—took relentless iteration on real hardware.
+
+Guided by real-world usability, co-engineered alongside **Google Gemini** to refine every layer from C-level image scanning to system-level HUD interaction, and shaped by user feedback, **MT AutoClicker** is built to hand repetitive work over to a dependable runtime so you can focus on what matters.
 
 ---
 
 <p align="center">
   <strong>MT AutoClicker</strong><br>
-  让重复操作自动完成，让每一次点击都更有价值。
+  Observe cleanly, recognize accurately, and automate persistently on device.<br>
+  <sub>Co-engineered &amp; built together with <strong>Google Gemini</strong></sub>
 </p>
